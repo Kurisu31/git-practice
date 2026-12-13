@@ -1,3 +1,7 @@
 Name: Christan T. Tamma
 Role: Junior Fulllstack Developer
 Location: Philippines
+Fave Food: Sigig
+Fave Drink: Coke zero
+
+Changes made: Added favorite food and drinks 
